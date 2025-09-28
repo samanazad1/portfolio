@@ -14,7 +14,7 @@
       </div>
       <div class="hero-image">
         <div class="profile-image">
-          <img src="/images/profile-photo.jpg" alt="Saman Azad - Mobile Developer" class="profile-img">
+          <img src="@/assets/me.jpeg" alt="Saman Abdulrahman - Mobile Developer" class="profile-img">
         </div>
       </div>
     </div>
@@ -29,7 +29,7 @@ export default {
   name: 'HeroSection',
   data() {
     return {
-      name: 'Saman Azad ',
+      name: 'Saman Abdulrahman ',
       title: 'Mobile App Developer',
       description: 'I create amazing mobile experiences with Flutter and Swift. Passionate about clean architecture, beautiful UI/UX, and bringing ideas to life on iOS and Android platforms.'
     }

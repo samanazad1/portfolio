@@ -10,7 +10,7 @@
     </main>
     <footer class="footer">
       <div class="footer-content">
-        <p>&copy; {{ currentYear }} Saman Azad. All rights reserved.</p>
+        <p>&copy; {{ currentYear }} Saman Abdulrahman. All rights reserved.</p>
         <p>Built with ❤️ using Vue.js</p>
       </div>
     </footer>
@@ -22,7 +22,7 @@ import HeaderNav from './components/Header.vue'
 import HeroSection from './components/Hero.vue'
 import AboutSection from './components/About.vue'
 import SkillsSection from './components/Skills.vue'
-import ProjectsSection from './components/Projects.vue'
+// import ProjectsSection from './components/Projects.vue'
 import ContactSection from './components/Contact.vue'
 
 export default {
@@ -32,7 +32,7 @@ export default {
     HeroSection,
     AboutSection,
     SkillsSection,
-    ProjectsSection,
+    // ProjectsSection,
     ContactSection
   },
   computed: {

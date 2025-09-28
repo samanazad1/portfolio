@@ -8,7 +8,7 @@
       <div class="skills-content">
         <div class="skills-categories">
           <div class="skill-category">
-            <h3>Mobile Frameworks</h3>
+            <h3>Mobile Technologies</h3>
             <div class="skills-grid">
               <div 
                 v-for="skill in frontendSkills" 
@@ -16,7 +16,9 @@
                 class="skill-item"
                 :class="{ active: skill.featured }"
               >
-                <div class="skill-icon">{{ skill.icon }}</div>
+                <div class="skill-icon">
+                  <img :src="skill.icon" :alt="skill.name + ' icon'" />
+                </div>
                 <div class="skill-info">
                   <h4>{{ skill.name }}</h4>
                   <div class="skill-bar">
@@ -40,7 +42,9 @@
                 class="skill-item"
                 :class="{ active: skill.featured }"
               >
-                <div class="skill-icon">{{ skill.icon }}</div>
+                <div class="skill-icon">
+                  <img :src="skill.icon" :alt="skill.name + ' icon'" />
+                </div>
                 <div class="skill-info">
                   <h4>{{ skill.name }}</h4>
                   <div class="skill-bar">
@@ -64,7 +68,9 @@
                 class="skill-item"
                 :class="{ active: skill.featured }"
               >
-                <div class="skill-icon">{{ skill.icon }}</div>
+                <div class="skill-icon">
+                  <img :src="skill.icon" :alt="skill.name + ' icon'" />
+                </div>
                 <div class="skill-info">
                   <h4>{{ skill.name }}</h4>
                   <div class="skill-bar">
@@ -90,28 +96,28 @@ export default {
   data() {
     return {
       frontendSkills: [
-        { name: 'Flutter', level: 90, icon: '�', featured: true },
-        { name: 'Dart', level: 90, icon: '🎯', featured: true },
-        { name: 'Swift', level: 85, icon: '🍎', featured: true },
-        { name: 'SwiftUI', level: 80, icon: '📱', featured: true },
-        { name: 'UIKit', level: 75, icon: '�️', featured: false },
-        { name: 'Material Design', level: 85, icon: '🎨', featured: false }
+        { name: 'Flutter', level: 90, icon: require('@/assets/flutter-icon.png'), featured: true },
+        { name: 'Dart', level: 90, icon: require('@/assets/dart.png'), featured: true },
+        // { name: 'Swift', level: 85, icon: require('@/assets/swift.png'), featured: true },
+        { name: 'SwiftUI', level: 80, icon: require('@/assets/swift.png'), featured: true },
+        // { name: 'UIKit', level: 75, icon: require('@/assets/swift.png'), featured: false },
+        // { name: 'Material Design', level: 85, icon: '🎨', featured: false }
       ],
       backendSkills: [
-        { name: 'BLoC Pattern', level: 85, icon: '�', featured: true },
-        { name: 'Riverpod', level: 80, icon: '🌊', featured: true },
-        { name: 'Provider', level: 75, icon: '⚡', featured: false },
-        { name: 'Firebase', level: 80, icon: '🔥', featured: true },
-        { name: 'Core Data', level: 70, icon: '�', featured: false },
-        { name: 'REST APIs', level: 85, icon: '🔗', featured: false }
+        { name: 'BLoC Pattern', level: 85, icon: require('@/assets/flutter-icon.png'), featured: true },
+        { name: 'Riverpod', level: 80, icon: require('@/assets/flutter-icon.png'), featured: true },
+        { name: 'Provider', level: 75, icon: require('@/assets/flutter-icon.png'), featured: false },
+        { name: 'Firebase', level: 80, icon: require('@/assets/firebase.png'), featured: true },
+        { name: 'Core Data', level: 70, icon: require('@/assets/core.png'), featured: false },
+        { name: 'REST APIs', level: 85, icon:require('@/assets/api.png'), featured: false }
       ],
       toolsSkills: [
-        { name: 'Xcode', level: 85, icon: '�', featured: true },
-        { name: 'Android Studio', level: 80, icon: '🤖', featured: true },
-        { name: 'VS Code', level: 90, icon: '💻', featured: false },
-        { name: 'Git', level: 85, icon: '�', featured: false },
-        { name: 'Figma', level: 80, icon: '🎨', featured: false },
-        { name: 'TestFlight', level: 75, icon: '✈️', featured: false }
+        { name: 'Xcode', level: 85, icon: require('@/assets/Xcode.png'), featured: true },
+        { name: 'Android Studio', level: 80, icon: require('@/assets/android.png'), featured: true },
+        { name: 'VS Code', level: 90, icon: require('@/assets/vscode.png'), featured: false },
+        { name: 'Git', level: 85, icon: require('@/assets/git.png'), featured: false },
+        // { name: 'Figma', level: 80, icon: '🎨', featured: false },
+        { name: 'TestFlight', level: 75, icon: require('@/assets/Xcode.png'), featured: false }
       ]
     }
   }
@@ -222,6 +228,12 @@ export default {
   background: white;
   border-radius: 10px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.skill-icon img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 
 .skill-info {

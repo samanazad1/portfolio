@@ -6,13 +6,7 @@
         <p class="section-subtitle">Get to know me better</p>
       </div>
       <div class="about-content">
-        <div class="about-image">
-          <div class="image-wrapper">
-            <div class="profile-container">
-              <img src="/images/about-photo.jpg" alt="Saman Azad - About" class="about-img">
-            </div>
-          </div>
-        </div>
+        
         <div class="about-text">
           <h3>{{ personalTitle }}</h3>
           <p>{{ description }}</p>
@@ -46,12 +40,12 @@ export default {
   data() {
     return {
       personalTitle: 'Passionate Mobile Developer & UI/UX Enthusiast',
-      description: `I'm a dedicated mobile app developer with expertise in Flutter and Swift development since September 2023. I specialize in creating cross-platform applications with Flutter and native iOS apps with SwiftUI. Having worked on 7 mobile applications, my passion lies in crafting beautiful, performant mobile experiences with clean architecture patterns like BLoC and Riverpod. When I'm not coding, you can find me exploring new mobile development trends, contributing to open-source Flutter packages, or designing intuitive user interfaces.`,
-      experience: '2+ Years (Since Sep 2023)',
+      description: `I am a dedicated mobile application developer with expertise in Flutter and Swift. I specialize in building cross-platform applications using Flutter and native iOS applications with SwiftUI. I am passionate about delivering high-quality, performant mobile experiences supported by clean architectural patterns such as BLoC and Riverpod. Beyond development, I actively explore emerging trends in mobile technologies, contribute to open-source Flutter packages, and design intuitive, user-friendly interfaces.`,
+      experience: '@DevSpace 2+ Years (Since Sep 2023)',
       projectsCount: '7 Mobile Applications',
       location: 'Erbil, Kurdistan, Iraq',
       email: 'samanazadd23@gmail.com',
-      resumeLink: '#'
+      resumeLink: '/samans-cv.pdf'
     }
   }
 }
@@ -99,10 +93,9 @@ export default {
 }
 
 .about-content {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 4rem;
-  align-items: center;
+  display: block;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .about-image {
