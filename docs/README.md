@@ -4,8 +4,8 @@ heroImage: /me.jpeg
 heroText: Saman Azad
 tagline: Mobile App Developer
 actions:
-  - text: View My Work
-    link: /projects/
+  - text: About Me
+    link: /about/
     type: primary
   - text: Get In Touch
     link: /contact/
